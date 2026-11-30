@@ -24,7 +24,7 @@ Instagram のプロフィール（グリッド投稿・リール）を、ログ�
 ## 使い方
 
 1. Chrome で Instagram にログインします。
-2. 保存したいプロフィール（例: `https://www.instagram.com/yukimi_mito/`）を開きます。
+2. 保存したいプロフィール（例: `https://www.instagram.com/example_user/`）を開きます。
 3. 拡張機能アイコンを押すとユーザー名が自動で入ります。違う場合は手で入力します。
 4. 「ダウンロード開始」を押します。
 
