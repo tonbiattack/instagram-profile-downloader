@@ -1,0 +1,50 @@
+name: バグ報告
+description: 動作しない・保存されないなどの不具合を報告する
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        個人情報・Cookie の値・非公開アカウントの内容は書かないでください。
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと
+      description: 実際の結果と、期待した結果
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |
+        1. https://www.instagram.com/<user>/ を開く
+        2. 拡張アイコン → ダウンロード開始
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: chrome
+    attributes:
+      label: Chrome のバージョン
+      placeholder: 158.0.8127.37
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: エラー表示
+      description: ポップアップの文言、chrome://extensions の Errors、DevTools のコンソール
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: 補足
+      description: 投稿数、処理が止まった位置、保存先の状態など
