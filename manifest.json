@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Profile Downloader",
+  "version": "0.1.0",
+  "description": "ログイン中の Instagram セッションを使い、プロフィールの投稿・リール画像/動画をまとめて保存します。",
+  "permissions": ["downloads", "storage", "tabs", "scripting"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Instagram Profile Downloader"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
